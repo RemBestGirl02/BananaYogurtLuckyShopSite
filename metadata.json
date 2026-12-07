@@ -1,0 +1,6 @@
+{
+  "name": "Banana Yogurt Lucky Shop",
+  "description": "Bespoke handmade keepsake jewellery, custom perfumes, pet chokers, and beaded accessories crafted to order.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

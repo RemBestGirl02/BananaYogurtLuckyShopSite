@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Nunito", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-cream: #FFF9F0;
+  --color-blush: #FFF0F4;
+  --color-butter: #FFF4D4;
+  --color-mint: #EFFAF4;
+  --color-lavender: #F7F0FF;
+  --color-cocoa: #3E2733;
+  --color-cocoa-muted: #7A5C6B;
+  --color-berry: #D64572;
+  --color-berry-dark: #B9325E;
+  --color-honey: #D98A1A;
+  --color-biscuit: #F3D9E2;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-cream);
+    color: var(--color-cocoa);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-cream);
+    color: var(--color-cocoa);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    font-variation-settings: "SOFT" 100, "WONK" 1;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.cute-polka-bg {
+  background-color: #FFF9F0;
+  background-image: radial-gradient(#F7C6D5 1.1px, transparent 1.1px);
+  background-size: 20px 20px;
+}
+
+.cute-gingham-soft {
+  background-color: #FFF7E8;
+  background-image:
+    linear-gradient(90deg, rgba(246, 201, 214, 0.22) 50%, transparent 50%),
+    linear-gradient(rgba(246, 201, 214, 0.22) 50%, transparent 50%);
+  background-size: 24px 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
